@@ -6,7 +6,7 @@
 
 Static SVG progress bars for every whole percentage from **0% to 100%**, hosted on GitHub Pages.
 
-These images are generated from the design in [guibranco/progressbar](https://github.com/guibranco/progressbar). That project also supported dynamic links (where the percentage was computed on request), but the dynamic service is down as of writing this. This repository pre-generates every value as a plain static file, so it doesn't rely on Vercel's usage limits.
+These images are generated from the design in [guibranco/progressbar](https://github.com/guibranco/progressbar). That project also supports dynamic links (where the percentage is computed on request), but this project was created as a replacement while their service was down. This repository pre-generates every value as a plain static file, so it doesn't rely on Vercel or Render usage limits.
 
 ## Usage
 
